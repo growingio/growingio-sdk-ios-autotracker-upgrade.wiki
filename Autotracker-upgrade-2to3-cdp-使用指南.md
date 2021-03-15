@@ -13,6 +13,10 @@
 ```c
 pod 'GrowingAnalytics-upgrade/Autotracker-upgrade-2to3-cdp'
 ```
+并且pod不要使用动态库格式，请注释掉 `use_frameworks!`
+```c
+#use_frameworks! 
+```
 
 2. 在`application:didFinishLaunchingWithOptions:`方法中，且在初始化方法之前，调用`[Growing upgrade]` ，并修改初始化方法为 `GrowingAutotracker`类的接口。
 
