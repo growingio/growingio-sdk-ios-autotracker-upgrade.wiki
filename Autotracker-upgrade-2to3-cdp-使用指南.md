@@ -1,10 +1,15 @@
 # Autotracker-upgrade-2to3-cdp 使用指南
 
-如果你的sdk满足以下条件，可以使用此upgrade
+如果你属于下列两种类型之一，可以使用此upgrade
+- 2.0升级用户
 
 1. 已集成`CDP 2.x 埋点SDK`
 2. 想从 `埋点SDK` 迁移至 `无埋点SDK`
 3. 想迁移到`3.x版本`
+
+- 3.0想兼容运营SDK的用户
+
+  使用SDK 3.0的无埋点SDK，又想使用运营SDK用户。
 
 ## 集成步骤
 
