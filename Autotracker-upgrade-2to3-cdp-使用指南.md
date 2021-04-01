@@ -17,6 +17,7 @@
 
 ```c
 pod 'GrowingAnalytics-upgrade/Autotracker-upgrade-2to3-cdp'
+pod 'GrowingAnalytics-cdp/Autotracker'
 ```
 并且pod不要使用动态库格式，请注释掉 `use_frameworks!`
 ```c
