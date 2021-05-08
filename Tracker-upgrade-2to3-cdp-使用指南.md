@@ -15,7 +15,7 @@ pod 'GrowingAnalytics-cdp/Tracker'
 #use_frameworks! 
 ```
 
-2. 在`application:didFinishLaunchingWithOptions:`方法中，且在初始化方法之前，调用`[Growing upgrade]` ，并修改初始化方法为 `GrowingTracker`类的接口。
+2. 在`application:didFinishLaunchingWithOptions:`方法中，修改初始化方法为 `GrowingTracker`类的接口。
 
 ```c
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
