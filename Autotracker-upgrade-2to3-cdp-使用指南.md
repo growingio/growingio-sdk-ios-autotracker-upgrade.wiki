@@ -24,12 +24,11 @@ pod 'GrowingAnalytics-cdp/Autotracker'
 #use_frameworks! 
 ```
 
-2. 在`application:didFinishLaunchingWithOptions:`方法中，且在初始化方法之前，调用`[Growing upgrade]` ，并修改初始化方法为 `GrowingAutotracker`类的接口。
+2. 在`application:didFinishLaunchingWithOptions:`方法中，修改初始化方法为 `GrowingAutotracker`类的接口。
 
 ```c
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
-    [Growing upgrade];
     GrowingTrackConfiguration *config = [[GrowingTrackConfiguration alloc] initWithProjectId:@"a500f222e29e3b0c"];
     config.dataSourceId = @"b4a81e6c07645691";
     config.debugEnabled = YES;
