@@ -1,6 +1,6 @@
 # Autotracker-upgrade-2to3-cdp 使用指南
 
-如果你属于下列两种类型之一，可以使用此upgrade
+如果您属于下列两种类型之一，可以使用此upgrade
 - 2.0升级用户
 
 1. 已集成`CDP 2.x 埋点SDK`
