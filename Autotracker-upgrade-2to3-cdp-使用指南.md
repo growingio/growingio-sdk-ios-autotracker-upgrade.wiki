@@ -45,7 +45,7 @@ pod 'GrowingAnalytics-cdp/Autotracker'
 ## 常见问题
 Q1. 运营SDK适配版本有什么要求？
 
-A: GrowingIO 采集SDK 在3.0及以上版本，GrowingIO 运营SDK 版本建议使用1.4.5及以上。
+A: GrowingIO 采集SDK 在3.0及以上版本，GrowingIO 运营SDK 版本建议使用1.4.7及以上。
 
 Q2. 使用 use_frameworks! 应该会导致编译时找不到 _OBJC_CLASS_$_Growing，该如何解决？
 
