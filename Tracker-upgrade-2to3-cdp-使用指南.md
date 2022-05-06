@@ -18,11 +18,12 @@ pod 'GrowingAnalytics-cdp/Tracker'
 
 2. 在`application:didFinishLaunchingWithOptions:`方法中，修改初始化方法为 `GrowingTracker`类的接口。
 
-```c
+```Objective-C
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
-    GrowingTrackConfiguration *config = [[GrowingTrackConfiguration alloc] initWithProjectId:@"a500f222e29e3b0c"];
-    config.dataSourceId = @"b4a81e6c07645691";
+    // 复制以下初始化代码
+    GrowingTrackConfiguration *config = [[GrowingTrackConfiguration alloc] initWithProjectId:@"<#YourAccountId#>"];
+    config.dataSourceId = @"<#YourDatasourceId#>";
     config.debugEnabled = YES;
     [GrowingTracker startWithConfiguration:config launchOptions:launchOptions];
    
@@ -44,11 +45,11 @@ A: 按照以下步骤进行操作：
 
 1. 按照 Autotracker-upgrade-2to3-cdp 使用指南集成步骤集成，不注释use_frameworks!，并执行 pod install
 
-2. 在 Project -> General -> Frameworks, Libraries, and Embedded Content 点击加号，添加 Pods/GrowingAnalytics-upgrade/Autotracker-upgrade-2to3-cdp/Frameworks 目录下的 GrowingCDPCoreKit.framework
+2. 在 Project -> General -> Frameworks, Libraries, and Embedded Content 点击加号，添加 Pods/GrowingAnalytics-upgrade/Autotracker-upgrade-2to3-cdp/Frameworks 目录下的 GrowingCDPCoreKit.xcframework
 
 3. 选择 Embed 为 Do Not Embed
 
 4. 通过 MobileDebugger 验证无埋点/埋点事件是否正常发送
 
-5. 同样的，如果使用了GrowingIO 运营SDK，编译时找不到 _OBJC_CLASS_$_GrowingMonitorKit 等等，也要按照以上 2、3 步骤执行，目录为 Pods/GrowingAnalytics-upgrade/Upgrade-base/Frameworks/GrowingMonitorKit.framework
+5. 同样的，如果使用了GrowingIO 运营SDK，编译时找不到 _OBJC_CLASS_$_GrowingMonitorKit 等等，也要按照以上 2、3 步骤执行，目录为 Pods/GrowingAnalytics-upgrade/Upgrade-base/Frameworks/GrowingMonitorKit.xcframework
 
