@@ -30,6 +30,7 @@ pod 'GrowingAnalytics-cdp/Autotracker'
 ```Objective-C
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
+    // 复制以下初始化代码
     GrowingTrackConfiguration *config = [[GrowingTrackConfiguration alloc] initWithProjectId:@"<#YourAccountId#>"];
     config.dataSourceId = @"<#YourDatasourceId#>";
     config.debugEnabled = YES;
